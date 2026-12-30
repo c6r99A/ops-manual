@@ -22,4 +22,4 @@
 sha256sum 更新手册.md   # 必须等于 更新手册.sha256 里记的值
 ```
 
-> 同步时间 2026-12-30 15:51 · sha256 `5d598a2262e90854c1258ee221b838fa3019e6cd38bc653184d32fd2ff758a40` · 由内部 `scripts_ops/publish_ops_manual.py` 生成
+> 同步时间 2026-12-30 15:52 · sha256 `375e447a70c54cb06ce8241c92cad63252c125d93e35f00dc7eaf2db36ec6145` · 由内部 `scripts_ops/publish_ops_manual.py` 生成
